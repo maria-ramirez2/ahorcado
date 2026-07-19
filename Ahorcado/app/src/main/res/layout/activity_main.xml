@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center_horizontal">
+
+    <TextView
+        android:id="@+id/tvTitulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Juego El Ahorcado"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp"/>
+
+    <EditText
+        android:id="@+id/etPalabraSecreta"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Ingresa la palabra secreta"
+        android:inputType="textPassword"
+        android:layout_marginBottom="8dp"/>
+
+    <Button
+        android:id="@+id/btnIniciar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Iniciar Juego"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:id="@+id/tvPalabraOculta"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="_ _ _ _ _"
+        android:textSize="30sp"
+        android:letterSpacing="0.2"
+        android:textStyle="bold"
+        android:layout_marginBottom="12dp"
+        android:visibility="gone"/>
+
+    <EditText
+        android:id="@+id/etEntradaTeclado"
+        android:layout_width="60dp"
+        android:layout_height="wrap_content"
+        android:hint=" "
+        android:gravity="center"
+        android:inputType="textCapCharacters"
+        android:maxLength="1"
+        android:layout_marginBottom="8dp"
+        android:visibility="gone"/>
+
+    <TextView
+        android:id="@+id/tvIntentos"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Errores: 0 / 7"
+        android:textSize="16sp"
+        android:textColor="#FF1744"
+        android:layout_marginBottom="16dp"
+        android:visibility="gone"/>
+
+    <com.tu.paquete.ahorcado.AhorcadoCanvas
+        android:id="@+id/ahorcaditoCanvas"
+        android:layout_width="300dp"
+        android:layout_height="300dp"
+        android:background="#F5F5F5"
+        android:visibility="gone"/>
+
+</LinearLayout>
